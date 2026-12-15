@@ -15,7 +15,7 @@
 
 **2023 ICT Mentoring Competition**
 
-- 🏅 Award: **Bronze Prize (Final Winner)**  
+- 🏅 Award: **Bronze Prize (Main Winner)**  
 - 📌 Recognized as an AI + AR convergence project 
 - 📱 Developed Android-based AR interior application  
 
